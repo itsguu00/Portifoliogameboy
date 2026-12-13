@@ -29,3 +29,4 @@ Abra http://localhost:5500
 
 ## Colocar no ar (grátis)
 Suba a pasta num repositório do GitHub e ative **Settings → Pages**, ou arraste a pasta em vercel.com / netlify.com.
+# Portifoliogameboy
