@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gustavo Morais</title>
+  <meta name="description" content="Projetos, vídeos e a jornada do Gustavo Morais: de caminhoneiro a programador." />
+  <meta name="theme-color" content="#fe5826" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet" />
+  <link rel="icon" type="image/png" href="assets/mascote-64.png" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ================= TOPO ================= -->
+  <header class="topbar">
+    <a href="#inicio" class="brand">
+      <img class="brand-mascot" src="assets/mascote-64.png" alt="" width="64" height="64" />
+      <span id="brand-name"></span>
+    </a>
+    <nav>
+      <a href="#inicio">Início</a>
+      <a href="#player">Player</a>
+      <a href="#projetos">Fases</a>
+      <a href="#videos">Vídeos</a>
+      <a href="#redes">Redes</a>
+    </nav>
+    <button class="sound-btn" id="sound-btn" aria-label="Ligar/desligar som" title="Som"></button>
+  </header>
+
+  <!-- ================= HERO: mundo 1-1 ================= -->
+  <section class="hero" id="inicio">
+    <div class="sky" aria-hidden="true">
+      <div class="sun"><span class="sun-glow"></span><span class="sun-core"></span></div>
+      <div class="cloud c1"><svg viewBox="0 0 220 100" xmlns="http://www.w3.org/2000/svg"><path d="M40 88 C14 88 4 70 14 56 C22 44 38 44 46 48 C48 26 68 12 90 16 C104 4 134 4 148 22 C168 14 194 26 192 50 C212 52 220 70 210 82 C204 88 196 88 190 88 Z" fill="#fff"/><path d="M22 80 C60 90 160 90 206 78 C204 86 198 88 190 88 H40 C30 88 24 86 22 80Z" fill="#ffe1d6"/></svg></div>
+      <div class="cloud c2"><svg viewBox="0 0 220 100" xmlns="http://www.w3.org/2000/svg"><path d="M40 88 C14 88 4 70 14 56 C22 44 38 44 46 48 C48 26 68 12 90 16 C104 4 134 4 148 22 C168 14 194 26 192 50 C212 52 220 70 210 82 C204 88 196 88 190 88 Z" fill="#fff"/><path d="M22 80 C60 90 160 90 206 78 C204 86 198 88 190 88 H40 C30 88 24 86 22 80Z" fill="#ffe1d6"/></svg></div>
+      <div class="cloud c3"><svg viewBox="0 0 220 100" xmlns="http://www.w3.org/2000/svg"><path d="M40 88 C14 88 4 70 14 56 C22 44 38 44 46 48 C48 26 68 12 90 16 C104 4 134 4 148 22 C168 14 194 26 192 50 C212 52 220 70 210 82 C204 88 196 88 190 88 Z" fill="#fff"/><path d="M22 80 C60 90 160 90 206 78 C204 86 198 88 190 88 H40 C30 88 24 86 22 80Z" fill="#ffe1d6"/></svg></div>
+      <div class="cloud c4"><svg viewBox="0 0 220 100" xmlns="http://www.w3.org/2000/svg"><path d="M40 88 C14 88 4 70 14 56 C22 44 38 44 46 48 C48 26 68 12 90 16 C104 4 134 4 148 22 C168 14 194 26 192 50 C212 52 220 70 210 82 C204 88 196 88 190 88 Z" fill="#fff"/><path d="M22 80 C60 90 160 90 206 78 C204 86 198 88 190 88 H40 C30 88 24 86 22 80Z" fill="#ffe1d6"/></svg></div>
+      <svg class="hills" viewBox="0 0 1440 260" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="hill-far" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff9c7a"/><stop offset="1" stop-color="#f77e58"/></linearGradient>
+          <linearGradient id="hill-mid" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a3293f"/><stop offset="1" stop-color="#8e2a3d"/></linearGradient>
+          <linearGradient id="hill-front" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7a1a2d"/><stop offset="1" stop-color="#651424"/></linearGradient>
+        </defs>
+        <path d="M0 120 C 140 60, 260 70, 380 110 S 620 40, 780 90 S 1060 50, 1200 100 S 1380 70, 1440 90 V260 H0Z" fill="url(#hill-far)"/>
+        <path d="M0 170 C 160 110, 320 120, 470 165 S 760 110, 920 150 S 1240 120, 1440 160 V260 H0Z" fill="url(#hill-mid)"/>
+        <path d="M0 215 C 200 175, 380 190, 560 210 S 900 170, 1100 200 S 1340 190, 1440 205 V260 H0Z" fill="url(#hill-front)"/>
+        <g fill="#4a0f1b" opacity=".6">
+          <circle cx="210" cy="196" r="14"/><circle cx="228" cy="192" r="18"/><circle cx="248" cy="198" r="12"/>
+          <circle cx="1010" cy="190" r="12"/><circle cx="1028" cy="186" r="16"/><circle cx="1046" cy="192" r="11"/>
+        </g>
+      </svg>
+    </div>
+
+    <div class="hero-inner">
+      <div class="hud">
+        <span class="hud-item"><b class="tag tag-red">1P</b> <span id="hud-name"></span></span>
+        <span class="hud-item hud-hearts" id="hud-hearts"></span>
+        <span class="hud-item"><span id="hud-coin"></span>× <span id="hud-coins"></span></span>
+        <span class="hud-item"><b class="tag tag-blue">LV</b> <span id="hud-lv"></span></span>
+      </div>
+
+      <div class="hero-grid">
+        <div class="hero-left">
+          <div class="panel hero-panel">
+            <p class="world">MUNDO 1-1 · A JORNADA</p>
+            <h1 class="hero-title"><span id="typed"></span><span class="caret">_</span></h1>
+            <p class="hero-sub" id="hero-sub"></p>
+          </div>
+
+          <button class="panel quest" id="quest-btn" aria-haspopup="dialog">
+            <span class="quest-tag"><i id="quest-star"></i>MISSÃO PRINCIPAL</span>
+            <span class="quest-title" id="quest-title"></span>
+            <span class="quest-row">
+              <span class="segbar" id="quest-bar"></span>
+              <b class="quest-pct" id="quest-pct">0%</b>
+            </span>
+            <span class="quest-hint">▶ CLIQUE PARA VER AS CONQUISTAS</span>
+          </button>
+        </div>
+
+        <div class="mascot-stage">
+          <p class="speech" id="speech"></p>
+          <button class="mascot" id="mascot" aria-label="Mascote: clique para pular">
+            <img src="assets/mascote-512.png" alt="Mascote do Gustavo em pixel art, programando no notebook" width="512" height="512" />
+          </button>
+          <div class="platform" aria-hidden="true"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <main>
+    <!-- ================= PLAYER ================= -->
+    <section class="section" id="player">
+      <h2 class="section-title"><span class="chip c-red">01</span> FICHA DO PLAYER</h2>
+      <div class="player-card reveal">
+        <div class="class-box">
+          <p class="class-label">CLASSE</p>
+          <button class="class-stage" id="class-btn" aria-label="Mascote: clique para pular">
+            <img class="class-mascot" src="assets/mascote-512.png" alt="Mascote do Gustavo" width="512" height="512" loading="lazy" />
+            <span class="class-star" id="class-star"></span>
+          </button>
+          <p class="class-name" id="class-name"></p>
+          <p class="class-hint">clique no mascote!</p>
+        </div>
+        <div class="panel player-info">
+          <dl class="stats" id="stats"></dl>
+          <div class="bio" id="bio"></div>
+        </div>
+        <a class="panel feature" id="feature" target="_blank" rel="noopener"></a>
+      </div>
+    </section>
+
+    <!-- ================= PROJETOS ================= -->
+    <section class="section" id="projetos">
+      <h2 class="section-title"><span class="chip c-yellow">02</span> SELECIONE A FASE</h2>
+      <div class="menu" id="filters" role="tablist"></div>
+      <div class="cards" id="projects"></div>
+    </section>
+
+    <!-- ================= VÍDEOS ================= -->
+    <section class="section" id="videos">
+      <h2 class="section-title"><span class="chip c-green">03</span> REPLAYS DO CANAL</h2>
+      <div class="videos" id="videos-grid"></div>
+    </section>
+
+    <!-- ================= REDES ================= -->
+    <section class="section" id="redes">
+      <h2 class="section-title"><span class="chip c-purple">04</span> MULTIPLAYER</h2>
+      <p class="section-sub">Onde eu posto a jornada. Entra no time!</p>
+      <div class="socials" id="socials"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <img class="footer-mascot" src="assets/mascote-512.png" alt="" width="512" height="512" loading="lazy" />
+    <p>OBRIGADO POR JOGAR!</p>
+    <p class="footer-continue">CONTINUE? <span class="blink">▶ SIM</span></p>
+    <p class="footer-small">Feito por <span id="footer-name"></span> com HTML, CSS e JavaScript.</p>
+  </footer>
+
+  <!-- ================= DIÁRIO DE MISSÕES ================= -->
+  <dialog class="quest-log" id="quest-log" aria-labelledby="log-title">
+    <div class="log-window">
+      <header class="log-head">
+        <h2 id="log-title">DIÁRIO DE MISSÕES</h2>
+        <button class="log-close" id="log-close" aria-label="Fechar">X</button>
+      </header>
+      <p class="log-goal" id="log-goal"></p>
+      <div class="log-progress"><span class="segbar" id="log-bar"></span><b id="log-pct"></b></div>
+      <ol class="log-list" id="log-list"></ol>
+      <p class="log-foot">[ESC] fechar</p>
+    </div>
+  </dialog>
+
+  <!-- ================= MISSION COMPLETE ================= -->
+  <div class="complete" id="complete" hidden>
+    <div class="complete-inner">
+      <div class="confetti" id="confetti"></div>
+      <div class="complete-art">
+        <img class="complete-mascot" src="assets/mascote-512.png" alt="" width="512" height="512" />
+        <div class="trophy" id="trophy"></div>
+      </div>
+      <p class="complete-title" id="complete-title"></p>
+      <p class="complete-msg" id="complete-msg"></p>
+      <button class="px-btn" id="complete-btn">VER CONQUISTAS ▶</button>
+    </div>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="illustrations.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
